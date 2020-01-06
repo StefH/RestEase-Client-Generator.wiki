@@ -1,5 +1,9 @@
 # Options
 
+## Access
+Access the options via **Tools -->Options** and search for RestEase:
+![Goto Options](https://github.com/StefH/RestEase-Client-Generator/raw/master/resources/goto-options.png)
+
 ### General
 | Name | Description |
 | - | - |
