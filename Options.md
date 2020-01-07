@@ -12,6 +12,7 @@ Access the options via **Tools -->Options** and search for RestEase:
 | Use DateTimeOffset | Use DateTimeOffset instead of DateTime. The default value is 'False'.
 | Namespace for the Api | Append this namespace for the Api. The default value is 'Api'.
 | Namespace for the Models | Append this namespace for the Models. The default value is 'Models'.
+| Use .RestEaseOptions file | Read and write .RestEaseOptions file which can be used to overwrite some Visual Studio global RestEase options. The default value is 'True'. See also 
 
 ### Interface
 | Name | Description |
@@ -31,3 +32,28 @@ Access the options via **Tools -->Options** and search for RestEase:
 
 ### Screenshot
 ![Settings](https://github.com/StefH/RestEase-Client-Generator/raw/master/resources/settings.png)
+
+## User Option
+Note that it's also possible to override some global options.
+When you generate the C# client code, an additional file `{filename}.RestEaseOptions` is added like this:
+``` json
+{ /*Use this file to overrule the RestEase Client Generator Options*/
+  "AddAuthorizationHeader": false,
+  "ApiNamespace": "Api",
+  "AppendAsync": true,
+  "ApplicationOctetStreamType": "byte[]" /*Possible values are: 'byte[]', 'Stream'*/,
+  "ArrayType": "T[]" /*Possible values are: 'T[]', 'IEnumerable<T>', 'IList<T>', 'ICollection<T>', 'List<T>'*/,
+  "FailOnOpenApiErrors": false,
+  "ForceContentTypeToApplicationJson": false,
+  "GenerateApplicationOctetStreamExtensionMethods": true,
+  "GenerateFormUrlEncodedExtensionMethods": true,
+  "GenerateMultipartFormDataExtensionMethods": true,
+  "MethodReturnType": "T" /*Possible values are: 'T', 'string', 'HttpResponseMessage', 'Response<T>', 'Stream'*/,
+  "ModelsNamespace": "Models",
+  "MultipartFormDataFileType": "byte[]" /*Possible values are: 'byte[]', 'Stream'*/,
+  "PreferredContentType": "application/json" /*Possible values are: 'application/json', 'application/xml'*/,
+  "ReturnObjectFromMethodWhenResponseIsDefinedButNoModelIsSpecified": false,
+  "UseDateTimeOffset": false,
+  "UseOperationIdAsMethodName": true
+}
+```
