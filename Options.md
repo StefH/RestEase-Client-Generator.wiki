@@ -10,7 +10,7 @@ Access the options via **Tools -->Options** and search for RestEase:
 | Use DateTimeOffset | Use DateTimeOffset instead of DateTime. The default value is 'False'.
 | Namespace for the Api | Append this namespace for the Api. The default value is 'Api'.
 | Namespace for the Models | Append this namespace for the Models. The default value is 'Models'.
-| Use .RestEaseOptions file | Read and write .RestEaseOptions file which can be used to overwrite some Visual Studio global RestEase options. The default value is 'True'. See also 
+| Use .RestEaseOptions file | Read and write .RestEaseOptions file which can be used to overwrite some Visual Studio global RestEase options. The default value is 'True'. See also [user-options](https://github.com/StefH/RestEase-Client-Generator/wiki/Options#user-options).
 
 ### Interface
 | Name | Description |
