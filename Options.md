@@ -31,10 +31,10 @@ Access the options via **Tools -->Options** and search for RestEase:
 ### Screenshot
 ![Settings](https://github.com/StefH/RestEase-Client-Generator/raw/master/resources/settings.png)
 
-## User Option
+## User Options
 Note that it's also possible to override some global options.
 When you generate the C# client code, an additional file `{filename}.RestEaseOptions` is added like this:
-``` json
+```
 { /*Use this file to overrule the RestEase Client Generator Options*/
   "AddAuthorizationHeader": false,
   "ApiNamespace": "Api",
