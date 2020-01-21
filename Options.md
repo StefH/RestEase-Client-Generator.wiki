@@ -11,6 +11,7 @@ Access the options via **Tools -->Options** and search for RestEase:
 | Namespace for the Api | Append this namespace for the Api. The default value is 'Api'.
 | Namespace for the Models | Append this namespace for the Models. The default value is 'Models'.
 | Use .RestEaseOptions file | Read and write .RestEaseOptions file which can be used to overwrite some Visual Studio global RestEase options. The default value is 'True'. See also [user-options](https://github.com/StefH/RestEase-Client-Generator/wiki/Options#user-options).
+| Update .RestEaseOptions file with new options | Update the .RestEaseOptions file when new options are added to the Visual Studio global RestEase options. The default value is 'True'.
 
 ### Interface
 | Name | Description |
@@ -27,6 +28,15 @@ Access the options via **Tools -->Options** and search for RestEase:
 | Preferred Content-Type | Preferred Content-Type to use when both 'application/json' and 'application/xml' are defined. The default value is 'application/json'.
 | Force Content-Type to 'application/json' | Always use Content-Type 'application/json', also when multiple Content-Types are are defined. The default value is 'False'.
 | Use OperationId as method name | Use the OperationId as method name, if valid. The default value is 'False'.
+| Preferred SecurityDefinition | Preferred SecurityDefinition type to add to the interface. The default value is 'Automatic'.
+| Make NonRequired parameters optional | Append '= null' to optional parameters in the interface methods. The default value is 'True'.
+| Define headers interface | Define all method-headers on the interface. The default value is 'False'.
+
+### Models
+| Name | Description |
+| - | - |
+| Generate properties as nullable for OpenApi 2.0 | Generate all (primitive) properties as nullable for OpenApi 2.0, the default value is 'False'.
+| Support 'x-nullable' | Support vendor extension 'x-nullable' to indicate a property as nullable for OpenApi 2.0, the default value is 'False'.
 
 ### Screenshot
 ![Settings](https://github.com/StefH/RestEase-Client-Generator/raw/master/resources/settings.png)
